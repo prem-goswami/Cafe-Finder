@@ -1,0 +1,143 @@
+/* HomePage styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.homepage {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f3e7e9 0%, #c9e4f6 100%);
+  height: 100vh;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: auto;
+}
+.homepage h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #6d28d9;
+}
+.homepage p {
+  font-size: 1.2rem;
+  color: #374151;
+  margin-bottom: 2rem;
+}
+.homepage button {
+  background: #6d28d9;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  margin: 0 0.5rem 1rem 0.5rem;
+  cursor: pointer;
+  transition: background 0.5s;
+}
+.homepage button:hover {
+  background: #4c1d95;
+}
+.cards-container {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* GetLocation styles */
+.get-location-loading {
+  font-size: 1.2rem;
+  color: #6d28d9;
+  margin-top: 2rem;
+}
+
+.display-cards h2 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  font-size: 30px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: #2563eb;
+}
+
+.display-cards ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  margin-bottom: 100px;
+}
+
+.display-cards li {
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(44, 62, 80, 0.08);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.display-cards li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(44, 62, 80, 0.12);
+  transition: all 0.3s ease;
+}
+.display-cards img {
+  width: 500px;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.display-cards .card-text {
+  padding: 1rem;
+  text-align: left;
+  color: #2563eb;
+}
+.display-cards .card-text div {
+  font-size: 0.9rem;
+  color: #4c1d95;
+  font-weight: 400;
+}
+.cafe-status-open {
+  color: #22c55e;
+  font-weight: bold;
+}
+.cafe-status-closed {
+  color: #ef4444;
+  font-weight: bold;
+}
+.heart-icon,
+.direction-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  bottom: 16px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.1);
+  cursor: pointer;
+  transition: color 0.2s, stroke 0.2s;
+  font-size: 2rem;
+  padding: 0;
+}
+
+.direction-icon {
+  right: 6px;
+}
+@media (min-width: 0px) {
+  .heart-icon {
+    right: calc(16px + 2rem);
+  }
+}
+.heart-icon svg,
+.direction-icon svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
