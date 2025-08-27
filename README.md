@@ -26,7 +26,7 @@ A beautiful React + Vite web app to discover and save the best cafes near you, p
 
 ## Screenshots
 
-![Homepage](./assets/Cafe-finder.png)
+![Homepage](src/assets/Cafe-Finder.png)
 
 ## Setup
 
